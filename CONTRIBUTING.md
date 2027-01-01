@@ -3,32 +3,36 @@
 
 Thank you for your interest in contributing to this project!
 
+## All Contributions
+
+All contributions are welcome. We appreciate your help in improving the Simple Interest Calculator project.
+
+## Bug Reports
+
+Bug reports are welcome. Please create an issue and describe the problem, expected behavior, and steps to reproduce it.
+
+## Bug Fixes
+
+Bug fixes are welcome. Please test your changes before submitting a pull request.
+
+## Documentation Improvements
+
+Documentation improvements are welcome. You can help improve the README.md file and other project documentation.
+
+## Enhancements
+
+Enhancements to the calculator are welcome. Suggestions for new features and improvements are appreciated.
+
+## Ideas
+
+New ideas are always welcome. Share your suggestions through GitHub Issues or Pull Requests.
+
 ## How to Contribute
 
-1. Fork this repository.
+1. Fork the repository.
 2. Create a new branch.
 3. Make your changes.
-4. Test your code.
+4. Test your changes.
 5. Submit a pull request.
 
-## Coding Standards
-
-- Write clean and readable Bash code.
-- Use meaningful variable names.
-- Add comments where necessary.
-- Check your code before submitting.
-
-## Reporting Issues
-
-If you find a bug, please open an issue and describe:
-- What happened.
-- What you expected.
-- Steps to reproduce the problem.
-
-## Suggestions
-
-Suggestions and improvements are welcome.
-
-## Thank You
-
-Thank you for helping improve the Simple Interest Calculator!
+Thank you for contributing!
