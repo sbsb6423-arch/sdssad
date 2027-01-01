@@ -3,34 +3,52 @@
 
 ## Our Pledge
 
-We are committed to providing a friendly, safe, and welcoming environment for all contributors.
+We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone.
+
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
 ## Our Standards
 
-Examples of positive behavior include:
-- Being respectful and considerate.
-- Accepting constructive feedback.
-- Focusing on what is best for the project.
-- Showing respect to other contributors.
+Examples of behavior that contributes to a positive environment:
+- Demonstrating empathy and kindness.
+- Respecting different opinions and experiences.
+- Giving and accepting constructive feedback.
+- Accepting responsibility for mistakes.
+- Focusing on what is best for the community.
 
 Unacceptable behavior includes:
-- Harassment or discrimination.
-- Offensive comments.
+- Harassment and discrimination.
+- Insulting or offensive comments.
 - Personal attacks.
-- Publishing private information.
+- Publishing private information without permission.
+- Copyright infringement and plagiarism.
+- Other inappropriate behavior.
 
-## Responsibilities
+## Enforcement Responsibilities
 
-Project maintainers are responsible for clarifying standards and taking appropriate action in response to unacceptable behavior.
+Project maintainers are responsible for clarifying and enforcing these standards. They may remove or reject contributions that violate this Code of Conduct.
 
 ## Scope
 
-This Code of Conduct applies to all project spaces and public interactions related to the project.
+This Code of Conduct applies within all project spaces and when an individual officially represents the project in public spaces.
 
 ## Enforcement
 
-Violations may result in warnings, temporary restrictions, or removal from the project.
+Unacceptable behavior may be reported to the project maintainers. All complaints will be reviewed promptly and fairly.
 
-## Contact
+## Enforcement Guidelines
 
-For questions about this Code of Conduct, contact the repository owner.
+Project maintainers will apply the following guidelines:
+
+1. Correction: A private warning for inappropriate behavior.
+2. Warning: A formal warning for repeated violations.
+3. Temporary Ban: Temporary restriction from project participation.
+4. Permanent Ban: Permanent removal for serious or repeated violations.
+
+## Copyright
+
+Copyright (c) 2027 sbsb6423-arch.
+
+This Code of Conduct is adapted from the Contributor Covenant, version 2.1.
+
+https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
