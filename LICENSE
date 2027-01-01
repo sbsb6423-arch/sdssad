@@ -1,14 +1,202 @@
 
-MIT License
+                                 Apache litsenziyasi
+                           2.0 versiyasi, 2004-yil yanvar
+                        http://www.apache.org/licenses/
 
-Copyright (c) 2027 sbsb6423-arch
+   FOYDALANISH, KO'PAYTIRISH VA TARQATISH SHARTLARI VA QOIDALARI
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software.
+   1. Ta'riflar.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+      "Litsenziya" foydalanish, ko'paytirish shartlari va qoidalarini anglatadi.
+      va ushbu hujjatning 1 dan 9 gacha bo'limlarida belgilanganidek tarqatish.
+
+      "Litsenziya beruvchi" mualliflik huquqi egasi yoki vakolat bergan tashkilotni anglatadi
+      litsenziyani berayotgan mualliflik huquqi egasi.
+
+      "Yuridik shaxs" amaldagi tashkilot va barchaning birlashmasini anglatadi
+      nazorat qiluvchi, ular tomonidan nazorat qilinadigan yoki umumiy bo'lgan boshqa sub'ektlar
+      ushbu tashkilot bilan nazorat qilish. Ushbu ta'rif maqsadlari uchun,
+      "nazorat" (i) to'g'ridan-to'g'ri yoki bilvosita sabab bo'lish kuchini anglatadi
+      shartnoma asosida yoki bunday tashkilotning rahbarligi yoki boshqaruvi
+      aks holda, yoki (ii) ellik foiz (50%) yoki undan ko'prog'iga egalik qilish
+      muomaladagi aksiyalar yoki (iii) bunday tashkilotning foydali egaligi.
+
+      "Siz" (yoki "Sizning") jismoniy yoki yuridik shaxsni anglatadi
+      ushbu Litsenziya tomonidan berilgan ruxsatnomalardan foydalanish.
+
+      "Manba" shakli o'zgartirishlar kiritish uchun afzal ko'rilgan shaklni anglatadi,
+      dasturiy ta'minot manba kodi, hujjatlarni o'z ichiga oladi, lekin ular bilan cheklanmaydi
+      manba va konfiguratsiya fayllari.
+
+      "Obyekt" shakli mexanik natijada hosil bo'lgan har qanday shaklni anglatadi
+      Manba shaklini o'zgartirish yoki tarjima qilish, shu jumladan, lekin
+      kompilyatsiya qilingan obyekt kodi, yaratilgan hujjatlar bilan cheklanmagan,
+      va boshqa media turlariga o'tkazish.
+
+      "Asar" deganda, manbada yoki manbada bo'lishidan qat'i nazar, mualliflik asari tushuniladi.
+      Litsenziya bo'yicha taqdim etilgan obyekt shakli, a tomonidan ko'rsatilganidek
+      asarga kiritilgan yoki unga ilova qilingan mualliflik huquqi to'g'risidagi bildirishnoma
+      (misol quyidagi Ilovada keltirilgan).
+
+      "Hosil asarlar" deganda, Manba yoki Ob'ektdagi har qanday asar tushuniladi
+      Asarga asoslangan (yoki undan olingan) va buning uchun
+      tahririyat tuzatishlari, izohlar, batafsil ma'lumotlar yoki boshqa o'zgartirishlar
+      umuman olganda, asl mualliflik asarini ifodalaydi. Maqsadlar uchun
+      Ushbu Litsenziyaning, Hosil Ishlar tarkibida qolgan asarlar bo'lmaydi
+      interfeyslaridan ajratilishi mumkin yoki shunchaki ularga bog'lanishi (yoki nomi bilan bog'lanishi) mumkin,
+      Asar va uning hosilalari.
+
+      "Hissa" deganda har qanday mualliflik asari, shu jumladan
+      Asarning asl nusxasi va har qanday o'zgartirishlar yoki qo'shimchalar
+      ataylab ushbu Asar yoki uning hosilalariga
+      mualliflik huquqi egasi tomonidan Asarga kiritish uchun Litsenziya beruvchiga taqdim etilgan
+      yoki nomidan taqdim etishga vakolatli jismoniy yoki yuridik shaxs tomonidan
+      mualliflik huquqi egasi. Ushbu ta'rif maqsadlari uchun "topshirilgan"
+      yuborilgan har qanday elektron, og'zaki yoki yozma aloqa shaklini anglatadi
+      Litsenziya beruvchiga yoki uning vakillariga, shu jumladan, lekin ular bilan cheklanmagan holda
+      elektron pochta ro'yxatlari, manba kodini boshqarish tizimlari bo'yicha aloqa,
+      va ular tomonidan yoki ularning nomidan boshqariladigan muammolarni kuzatish tizimlari
+      Asarni muhokama qilish va takomillashtirish maqsadida litsenziya beruvchi, lekin
+      ko'zga tashlanadigan yoki boshqa yo'l bilan belgilangan aloqani istisno qilish
+      mualliflik huquqi egasi tomonidan yozma ravishda "Hissa emas" deb belgilangan.
+
+      "Hissa qo'shuvchi" deganda Litsenziar va har qanday jismoniy yoki yuridik shaxs tushuniladi
+      Litsenziya beruvchi tomonidan kimning nomidan hissa olingan bo'lsa va
+      keyinchalik Asarga kiritilgan.
+
+   2. Mualliflik huquqi litsenziyasini berish. Shartlar va qoidalarga muvofiq
+      ushbu Litsenziya asosida, har bir hissa qo'shuvchi sizga abadiy,
+      butun dunyo bo'ylab, eksklyuziv bo'lmagan, bepul, royaltisiz, qaytarib bo'lmaydigan
+      mualliflik huquqi litsenziyasi, hosilalarni ko'paytirish, tayyorlash,
+      ommaga namoyish qilish, ommaga namoyish qilish, sublitsenziyalash va tarqatish
+      Asar va shunga o'xshash hosilalar manba yoki obyekt shaklida.
+
+   3. Patent litsenziyasini berish. Shartlar va qoidalarga muvofiq
+      ushbu Litsenziya asosida, har bir hissa qo'shuvchi sizga abadiy,
+      butun dunyo bo'ylab, eksklyuziv bo'lmagan, bepul, royaltisiz, qaytarib bo'lmaydigan
+      (ushbu bo'limda ko'rsatilganidan tashqari) patent litsenziyasini yaratish, qilgan,
+      Asardan foydalanish, sotishni taklif qilish, sotish, import qilish va boshqa yo'l bilan o'tkazish,
+      bunday litsenziya faqat litsenziyalanishi mumkin bo'lgan patent da'volariga tegishli bo'lgan hollarda
+      bunday ishtirokchi tomonidan, ular tomonidan majburiy ravishda buzilgan
+      Alohida hissa(lar) yoki ularning hissa(lar)ining kombinatsiyasi orqali
+      bunday hissa(lar) taqdim etilgan ish bilan. Agar siz
+      har qanday tashkilotga (shu jumladan, a) qarshi patent da'volarini qo'zg'atish
+      sud jarayonida o'zaro da'vo yoki qarshi da'vo) Asarni da'vo qilish
+      yoki Asarga kiritilgan hissa to'g'ridan-to'g'ri
+      yoki patentning buzilishiga hissa qo'shgan taqdirda, har qanday patent litsenziyalari
+      Ushbu Litsenziya bo'yicha sizga ushbu Ish uchun berilgan ish tugatiladi
+      bunday sud jarayoni qo'zg'atilgan sanadan boshlab.
+
+   4. Qayta tarqatish. Siz nusxalarini ko'paytirishingiz va tarqatishingiz mumkin
+      Asar yoki uning hosilalari har qanday vositada, u bilan yoki usiz
+      o'zgartirishlar va Manba yoki Ob'ekt shaklida, agar siz
+      quyidagi shartlarga javob bering:
+
+      (a) Siz Asarning boshqa oluvchilariga yoki
+          Derivativ ishlar ushbu litsenziyaning nusxasi; va
+
+      (b) Siz o'zgartirilgan har qanday fayllarda ko'zga ko'ringan bildirishnomalar bo'lishini ta'minlashingiz kerak
+          fayllarni o'zgartirganingizni bildirish; va
+
+      (c) Siz har qanday hosila asarning manba shaklida saqlashingiz kerak
+          Siz tarqatadigan barcha mualliflik huquqi, patent, savdo belgisi va
+          Asarning Manba shaklidan olingan mualliflik huquqi to'g'risidagi bildirishnomalar,
+          biron bir qismiga tegishli bo'lmagan bildirishnomalar bundan mustasno
+          hosilaviy ishlar; va
+
+      (d) Agar Asarda uning bir qismi sifatida "OGOHLANTIRISH" matnli fayli mavjud bo'lsa
+          tarqatish, keyin siz tarqatadigan har qanday hosila asarlar
+          mavjud bo'lgan atribut bildirishnomalarining o'qilishi mumkin bo'lgan nusxasini qo'shing
+          bunday OGOHLANTIRISH faylida, bunday bo'lmagan bildirishnomalar bundan mustasno
+          Hosil bo'lgan asarlarning biron bir qismiga, hech bo'lmaganda bittasida tegishli
+          quyidagi joylardan: tarqatilgan NOTICE matn fayli ichida
+          Hosil bo'lgan ishlarning bir qismi sifatida; Manba shaklida yoki
+          agar hosilaviy ishlar bilan birga taqdim etilsa, hujjatlar; yoki,
+          agar va bo'lsa, Derivativ Ishlar tomonidan yaratilgan displey ichida
+          bunday uchinchi tomon bildirishnomalari odatda paydo bo'ladigan joylarda. Tarkibi
+          NOTICE faylining ma'lumotlari faqat axborot maqsadida va
+          Litsenziyani o'zgartirmang. Siz o'zingizning mualliflik huquqingizni qo'shishingiz mumkin
+          Siz tarqatadigan Derivativ Ishlar ichidagi bildirishnomalar, yonida
+          yoki Asardan olingan OGOHLANTIRISH matniga qo'shimcha sifatida taqdim etilgan
+          bunday qo'shimcha atribut bildirishnomalarini talqin qilib bo'lmaydi
+          Litsenziyani o'zgartirish sifatida.
+
+      Siz o'zingizning mualliflik huquqi to'g'risidagi bayonotingizni o'zgartirishlaringizga qo'shishingiz mumkin va
+      qo'shimcha yoki boshqa litsenziya shartlari va qoidalarini taqdim etishi mumkin
+      Sizning o'zgartirishlaringizdan foydalanish, ko'paytirish yoki tarqatish uchun, yoki
+      Sizning foydalanishingiz sharti bilan, har qanday bunday hosila asarlar uchun, umuman olganda,
+      Asarni ko'paytirish va tarqatish aks holda quyidagilarga muvofiq bo'ladi
+      ushbu Litsenziyada ko'rsatilgan shartlar.
+
+   5. Hissalarni topshirish. Agar siz boshqacha ko'rsatmasangiz,
+      Asarga kiritish uchun ataylab taqdim etilgan har qanday hissa
+      Sizning litsenziarga bergan arizangiz shartlar va qoidalarga muvofiq bo'ladi
+      ushbu Litsenziya, qo'shimcha shartlar yoki qoidalarsiz.
+      Yuqoridagilarga qaramay, ushbu hujjatdagi hech narsa o'zgartirilmaydi yoki bekor qilinmaydi
+      siz imzolagan har qanday alohida litsenziya shartnomasining shartlari
+      bunday hissalar bo'yicha Litsenziar bilan.
+
+   6. Savdo belgilari. Ushbu litsenziya savdo belgilaridan foydalanishga ruxsat bermaydi
+      Litsenziya beruvchining nomlari, savdo belgilari, xizmat ko'rsatish belgilari yoki mahsulot nomlari,
+      tavsiflashda oqilona va odatiy foydalanish uchun zarur bo'lgan hollar bundan mustasno
+      Asarning kelib chiqishi va NOTICE faylining mazmunini takrorlash.
+
+   7. Kafolatdan voz kechish. Amaldagi qonunchilikda yoki
+      yozma ravishda kelishilgan holda, Litsenziya beruvchi Asarni taqdim etadi (va har biri
+      Ishtirokchi o'z hissalarini ("BOR HOLATDA") taqdim etadi,
+      Hech qanday kafolatlarsiz yoki shartlarsiz, aniq yoki
+      nazarda tutilgan, shu jumladan, cheklovsiz, har qanday kafolatlar yoki shartlar
+      MULK MUHOFAZASI, HUQUQNI BUZMASLIK, SOTUVGA YAROQLILIK yoki A UCHUN YAROQLILIK
+      MUAYYAN MAQSAD. Siz faqat o'zingiz aniqlash uchun javobgarsiz
+      Asardan foydalanish yoki qayta tarqatishning maqsadga muvofiqligi va har qanday narsani o'z zimmasiga olish
+      ushbu Litsenziya bo'yicha ruxsatnomalardan foydalanishingiz bilan bog'liq xavflar.
+
+   8. Javobgarlikni cheklash. Hech qanday holatda va hech qanday huquqiy nazariya bo'yicha,
+      fuqarolik huquqbuzarligi (shu jumladan beparvolik), shartnoma yoki boshqa yo'llar bilan bo'ladimi,
+      amaldagi qonunchilik talab qilmasa (masalan, qasddan va qo'pol ravishda)
+      beparvolik bilan qilingan harakatlar) yoki yozma ravishda kelishilgan bo'lsa, har qanday hissa qo'shuvchi bo'lishi shart
+      Sizga har qanday to'g'ridan-to'g'ri, bilvosita, maxsus zararlar, shu jumladan zararlar uchun javobgar.
+      natijasida yuzaga keladigan har qanday xarakterdagi tasodifiy yoki oqibatli zararlar
+      ushbu Litsenziyaning natijasi yoki undan foydalanishdan chiqib ketishi yoki undan foydalana olmaslik
+      Ish (shu jumladan, lekin ular bilan cheklanmagan holda, yaxshi niyatni yo'qotish natijasida etkazilgan zararni qoplash,
+      ishning to'xtashi, kompyuterning ishdan chiqishi yoki nosozligi, yoki har qanday va barchasi
+      boshqa tijorat zararlari yoki yo'qotishlari), hatto bunday hissa qo'shuvchi bo'lsa ham
+      bunday zararlar ehtimoli haqida ogohlantirilgan.
+
+   9. Kafolat yoki qo'shimcha javobgarlikni qabul qilish. Qayta tarqatish paytida
+      Asar yoki uning hosilalari, Siz taklif qilishni tanlashingiz mumkin,
+      va qo'llab-quvvatlashni qabul qilish, kafolat, kompensatsiya uchun haq olish,
+      yoki bunga mos keladigan boshqa javobgarlik majburiyatlari va/yoki huquqlari
+      Litsenziya. Biroq, bunday majburiyatlarni qabul qilishda siz faqat harakat qilishingiz mumkin
+      Sizning nomingizdan va faqat sizning javobgarligingiz ostida, nomidan emas
+      boshqa har qanday hissa qo'shuvchining va faqat siz zararni qoplashga rozi bo'lsangiz,
+      himoya qilish va har bir hissa qo'shuvchini har qanday javobgarlik uchun javobgarlikdan ozod qilish
+      bunday hissa qo'shuvchi tomonidan kelib chiqqan yoki unga qarshi asosli ravishda qo'yilgan da'volar
+      bunday kafolat yoki qo'shimcha majburiyatni qabul qilganingiz haqida.
+
+   SHARTLAR VA QOIDALARNING TUGASHI
+
+   ILOVA: Apache litsenziyasini ishingizga qanday qo'llash kerak.
+
+      Apache litsenziyasini ishingizga qo'llash uchun quyidagilarni ilova qiling
+      "[]" qavslari bilan o'ralgan maydonlar bilan standart bildirishnoma
+      o'zingizning shaxsingizni tasdiqlovchi ma'lumotlar bilan almashtirildi. (Qo'shmang
+      qavslar!) Matn tegishli joyga ilova qilinishi kerak
+      fayl formati uchun izoh sintaksisi. Shuningdek, biz quyidagilarni tavsiya qilamiz
+      fayl yoki sinf nomi va maqsad tavsifi kiritilishi kerak
+      osonroq bo'lishi uchun mualliflik huquqi to'g'risidagi bildirishnoma bilan bir xil "bosma sahifa"
+      uchinchi tomon arxivlarida identifikatsiya.
+
+   Mualliflik huquqi [yyyy] [mualliflik huquqi egasining ismi]
+
+   Apache litsenziyasi, 2.0 versiyasi ("Litsenziya") bo'yicha litsenziyalangan;
+   Siz ushbu fayldan faqat litsenziyaga muvofiq foydalana olmaysiz.
+   Siz litsenziyaning nusxasini quyidagi manzildan olishingiz mumkin
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Amaldagi qonunchilik talab qilmasa yoki yozma ravishda kelishilmagan bo'lsa, dasturiy ta'minot
+   Litsenziya bo'yicha tarqatilgan "BOR HOLATDA" ASOSIDA tarqatiladi,
+   Hech qanday kafolatlarsiz yoki shartlarsiz, xoh aniq yoki bilvosita.
+   Ruxsatnomalarni tartibga soluvchi aniq til uchun Litsenziyaga qarang va
+   Litsenziya bo'yicha cheklovlar.
